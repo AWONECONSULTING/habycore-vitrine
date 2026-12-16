@@ -73,7 +73,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .nav.solid{background:rgba(242,247,245,.82);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-color:var(--line);padding-block:10px}
 .nav .wrap{display:flex;align-items:center;gap:28px}
 .brand{display:block;width:150px;height:48px;flex:none}
-.brand svg{width:100%;height:100%}
+.brand img{display:block;width:100%;height:100%;object-fit:contain}
 .menu{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0}
 .menu a{display:block;padding:10px 14px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:500;color:var(--muted);transition:color .25s,background .25s}
 .menu a:hover{color:var(--indigo-d);background:rgba(98,102,254,.12)}
